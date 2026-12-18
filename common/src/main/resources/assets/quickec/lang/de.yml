@@ -1,0 +1,28 @@
+langVersion: 1.1
+
+main:
+  command:
+    this_command_is_only_for_players: "Dieser Befehl ist nur für Spieler"
+    no_player_provided: "Kein Spieler angegeben"
+    player_not_found: "Spieler nicht gefunden"
+    no_ender_chest_in_inventory: "Kein Endertruhen im Inventar. Du benötigst eine Endertruhe im Inventar."
+
+  help:
+    help_footer: "======================="
+    help_header: "QuickEnderChest Hilfe"
+    ec_command: "Öffne deine Endertruhe"
+    uec_command: "Öffne die Endertruhe eines anderen Spielers. /uec <MCID> oder /uec <UUID> erfordert die Berechtigung %s."
+
+  admin:
+    no_permission: "Du hast keine Berechtigung, die QuickEC-Einstellungen zu verwalten."
+    usage: "Verwendung: /quickec <require-ender-chest|permission>"
+    inventory_usage: "Verwendung: /quickec require-ender-chest [on|off]"
+    inventory_status: "Endertruhe im Inventar erforderlich: %value%"
+    permission_usage: "Verwendung: /quickec permission <Berechtigung> [true|false|op|not-op|default]"
+    invalid_permission_value: "Gib true, false, op, not-op oder default an."
+    permission_status: "Standardwert für %node%: %value%"
+    save_failed: "Die QuickEC-Einstellungen konnten nicht gespeichert werden. Prüfe das Serverprotokoll."
+
+  message:
+    no_permission: "Du hast keine Berechtigung für diesen Befehl (Berechtigung %s erforderlich)"
+    invalid_uuid: "Ungültige UUID"

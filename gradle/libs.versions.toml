@@ -1,0 +1,14 @@
+[versions]
+kotlin = "2.3.0"
+langman = "2.1.0"
+
+[libraries]
+kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "kotlin" }
+kotlin-reflect = { module = "org.jetbrains.kotlin:kotlin-reflect", version.ref = "kotlin" }
+langman-core = { module = "net.ririfa:langman-core", version.ref = "langman" }
+langman-yaml = { module = "net.ririfa:langman-ext.yaml", version.ref = "langman" }
+paper-legacy = { module = "io.papermc.paper:paper-api", version = "1.17.1-R0.1-SNAPSHOT" }
+paper-modern = { module = "io.papermc.paper:paper-api", version = "26.1.2.build.74-stable" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }

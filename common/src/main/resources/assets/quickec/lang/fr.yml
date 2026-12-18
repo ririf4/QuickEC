@@ -1,0 +1,28 @@
+langVersion: 1.1
+
+main:
+  command:
+    this_command_is_only_for_players: "Cette commande est réservée aux joueurs"
+    no_player_provided: "Aucun joueur n'a été spécifié"
+    player_not_found: "Joueur introuvable"
+    no_ender_chest_in_inventory: "Aucun coffre de l'Ender dans l'inventaire. Vous devez avoir un coffre de l'Ender dans votre inventaire."
+
+  help:
+    help_footer: "======================="
+    help_header: "Aide QuickEnderChest"
+    ec_command: "Ouvre votre coffre de l'Ender"
+    uec_command: "Ouvre le coffre de l'Ender d'un autre joueur. /uec <MCID> ou /uec <UUID> nécessite la permission %s."
+
+  admin:
+    no_permission: "Vous n’avez pas la permission de gérer les paramètres de QuickEC."
+    usage: "Utilisation : /quickec <require-ender-chest|permission>"
+    inventory_usage: "Utilisation : /quickec require-ender-chest [on|off]"
+    inventory_status: "Coffre de l’Ender requis dans l’inventaire : %value%"
+    permission_usage: "Utilisation : /quickec permission <permission> [true|false|op|not-op|default]"
+    invalid_permission_value: "Indiquez true, false, op, not-op ou default."
+    permission_status: "Valeur par défaut de %node% : %value%"
+    save_failed: "Impossible d’enregistrer les paramètres de QuickEC. Consultez le journal du serveur."
+
+  message:
+    no_permission: "Vous n'avez pas la permission d'exécuter cette commande (la permission %s est requise)"
+    invalid_uuid: "UUID invalide"

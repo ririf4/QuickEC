@@ -1,0 +1,28 @@
+langVersion: 1.1
+
+main:
+  command:
+    this_command_is_only_for_players: "プレイヤーのみがこのコマンドを実行できます"
+    no_player_provided: "プレイヤーが指定されていません"
+    player_not_found: "プレイヤーが見つかりません"
+    no_ender_chest_in_inventory: "エンダーチェストがインベントリにありません。インベントリにエンダーチェストを持っている必要があります"
+
+  help:
+    help_footer: "======================="
+    help_header: "QuickEnderChest ヘルプ"
+    ec_command: "自分のエンダーチェストを開く"
+    uec_command: "他のプレイヤーのエンダーチェストを開く。/uec <MCID> または /uec <UUID> %s の権限が必要です。"
+
+  admin:
+    no_permission: "QuickECの設定を変更する権限がありません。"
+    usage: "使い方: /quickec <require-ender-chest|permission>"
+    inventory_usage: "使い方: /quickec require-ender-chest [on|off]"
+    inventory_status: "エンダーチェストの所持条件: %value%"
+    permission_usage: "使い方: /quickec permission <権限> [true|false|op|not-op|default]"
+    invalid_permission_value: "true、false、op、not-op、default のいずれかを指定してください。"
+    permission_status: "%node% のデフォルト: %value%"
+    save_failed: "QuickECの設定を保存できませんでした。サーバーログを確認してください。"
+
+  message:
+    no_permission: "このコマンドを実行する権限がありません（%s の権限が必要です）"
+    invalid_uuid: "無効なUUIDです"

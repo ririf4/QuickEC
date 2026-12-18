@@ -1,0 +1,32 @@
+name: QuickEC
+version: '${version}'
+main: net.ririfa.quickec.QuickEC
+api-version: '1.17'
+load: STARTUP
+authors: [RiriFa]
+contributors: [RiriFa, cotrin_d8]
+softdepend: [LuckPerms]
+folia-supported: false
+commands:
+  ec:
+    description: Open your ender chest
+  uec:
+    description: Open another player's ender chest
+  quickec:
+    description: Manage QuickEC settings
+permissions:
+  quickec.admin:
+    description: Allows changing QuickEC settings
+    default: op
+  quickec.open.self:
+    description: Allows the player to open their own ender chest
+    default: true
+  quickec.open.others:
+    description: Allows the player to open other players' ender chests
+    default: op
+  quickec.open.ignore_inventory:
+    description: Allows the player to open their ender chest even if they don't have one in their inventory
+    default: op
+  quickec.open.click:
+    description: Allows the player to open their ender chest by clicking
+    default: true

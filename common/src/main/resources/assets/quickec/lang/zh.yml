@@ -1,0 +1,28 @@
+langVersion: 1.1
+
+main:
+  command:
+    this_command_is_only_for_players: "此命令仅限玩家使用"
+    no_player_provided: "未指定玩家"
+    player_not_found: "未找到玩家"
+    no_ender_chest_in_inventory: "你的背包中没有末影箱。需要在背包中持有一个末影箱。"
+
+  help:
+    help_footer: "======================="
+    help_header: "QuickEnderChest 帮助"
+    ec_command: "打开你的末影箱"
+    uec_command: "打开其他玩家的末影箱。/uec <MCID> 或 /uec <UUID> 需要权限 %s。"
+
+  admin:
+    no_permission: "你没有管理 QuickEC 设置的权限。"
+    usage: "用法：/quickec <require-ender-chest|permission>"
+    inventory_usage: "用法：/quickec require-ender-chest [on|off]"
+    inventory_status: "携带末影箱的要求：%value%"
+    permission_usage: "用法：/quickec permission <权限> [true|false|op|not-op|default]"
+    invalid_permission_value: "请输入 true、false、op、not-op 或 default。"
+    permission_status: "%node% 的默认值：%value%"
+    save_failed: "无法保存 QuickEC 设置。请查看服务器日志。"
+
+  message:
+    no_permission: "你没有执行此命令的权限（需要权限 %s）"
+    invalid_uuid: "无效的UUID"

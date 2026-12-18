@@ -1,0 +1,28 @@
+langVersion: 1.1
+
+main:
+  command:
+    this_command_is_only_for_players: "Only players can use this command."
+    no_player_provided: "No player specified."
+    player_not_found: "Player not found."
+    no_ender_chest_in_inventory: "No ender chest in inventory. You should have an ender chest in your inventory."
+
+  help:
+    help_footer: "======================="
+    help_header: "QuickEnderChest Help"
+    ec_command: "Open your ender chest."
+    uec_command: "Open another player's ender chest. /uec <MCID> or /uec <UUID> %s permission is required."
+
+  admin:
+    no_permission: "You do not have permission to manage QuickEC settings."
+    usage: "Usage: /quickec <require-ender-chest|permission>"
+    inventory_usage: "Usage: /quickec require-ender-chest [on|off]"
+    inventory_status: "Ender chest inventory requirement: %value%"
+    permission_usage: "Usage: /quickec permission <node> [true|false|op|not-op|default]"
+    invalid_permission_value: "Expected true, false, op, not-op, or default."
+    permission_status: "%node% default: %value%"
+    save_failed: "Could not save QuickEC settings. Check the server log."
+
+  message:
+    no_permission: "You don't have permission to execute this command. (%s permission is required)"
+    invalid_uuid: "Invalid UUID."
